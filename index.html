@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="player-container">
+        <div class="album-art">
+            <img src="https://c.saavncdn.com/043/Vaaranam-Aayiram-Instrumental-Version--Tamil-2011-20191009075503-500x500.jpg" alt="Album Cover">
+        </div>
+        <div class="track-info">
+            <h2>Chill Vibes</h2>
+            <p>Relaxing Beats</p>
+        </div>
+        <div class="progress-container">
+            <span class="time">3:40</span>
+            <div class="progress-bar">
+                <input type="range" class="seek-bar" min="0" max="100" value="20">
+            </div>
+            <span class="time">6:11</span>
+        </div>
+        <div class="controls">
+            <button class="control-btn shuffle"><i class="fas fa-random"></i></button>
+            <button class="control-btn prev"><i class="fas fa-backward"></i></button>
+            <button class="control-btn play-pause"><i class="fas fa-play"></i></button>
+            <button class="control-btn next"><i class="fas fa-forward"></i></button>
+            <button class="control-btn repeat"><i class="fas fa-redo"></i></button>
+        </div>
+        <audio class="audio-player" loop>
+            <source src="Nenjukkul_Peidhidum_Hariharan_Devan_Ekambaram_VVPrasanna.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+</body>
+</html>
